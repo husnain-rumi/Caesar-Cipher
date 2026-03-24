@@ -1,7 +1,4 @@
 # Caesar-Cipher
-Here's your README — just copy and paste this into the GitHub README editor:
-
-Caesar Cipher
 A Python program that encodes and decodes messages using the Caesar Cipher encryption technique.
 What it does
 
